@@ -1,0 +1,19 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "quesalio/resultados-de-quiniela",
+  "version": "1.0.0",
+  "title": "QueSalio Resultados de Quiniela",
+  "category": "widgets",
+  "icon": "editor-table",
+  "description": "Las cabezas de hoy de la quiniela de tu provincia y de la Nacional, actualizadas solas.",
+  "keywords": ["quiniela", "lotería", "resultados", "cabezas"],
+  "textdomain": "quesalio-resultados-de-quiniela",
+  "attributes": {
+    "quiniela": { "type": "string", "default": "" },
+    "credit": { "type": "boolean", "default": false }
+  },
+  "supports": { "html": false },
+  "editorScript": "file:./index.js",
+  "render": "file:./render.php"
+}

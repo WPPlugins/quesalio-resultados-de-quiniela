@@ -1,0 +1,161 @@
+{
+  "version": 1,
+  "widgets": [
+    {
+      "slug": "ciudad-buenos-aires",
+      "name": "Nacional (Ciudad)",
+      "fullName": "Quiniela Nacional (Ciudad)",
+      "src": "https://quesalio.com.ar/widget/quiniela/ciudad-buenos-aires",
+      "title": "Cabezas de la quiniela: Nacional",
+      "height": 257,
+      "maxWidth": 420,
+      "credit": {
+        "text": "QueSalio.com.ar",
+        "href": "https://quesalio.com.ar/quiniela/ciudad-buenos-aires"
+      }
+    },
+    {
+      "slug": "buenos-aires",
+      "name": "Provincia de Buenos Aires",
+      "fullName": "Quiniela de la Provincia de Buenos Aires",
+      "src": "https://quesalio.com.ar/widget/quiniela/buenos-aires",
+      "title": "Cabezas de la quiniela: Provincia y Nacional",
+      "height": 432,
+      "maxWidth": 420,
+      "credit": {
+        "text": "QueSalio.com.ar",
+        "href": "https://quesalio.com.ar/quiniela/buenos-aires"
+      }
+    },
+    {
+      "slug": "tucuman",
+      "name": "Tucumán",
+      "fullName": "Quiniela de Tucumán",
+      "src": "https://quesalio.com.ar/widget/quiniela/tucuman",
+      "title": "Cabezas de la quiniela: Tucumán y Nacional",
+      "height": 432,
+      "maxWidth": 420,
+      "credit": {
+        "text": "QueSalio.com.ar",
+        "href": "https://quesalio.com.ar/quiniela/tucuman"
+      }
+    },
+    {
+      "slug": "mendoza",
+      "name": "Mendoza",
+      "fullName": "Quiniela de Mendoza",
+      "src": "https://quesalio.com.ar/widget/quiniela/mendoza",
+      "title": "Cabezas de la quiniela: Mendoza y Nacional",
+      "height": 432,
+      "maxWidth": 420,
+      "credit": {
+        "text": "QueSalio.com.ar",
+        "href": "https://quesalio.com.ar/quiniela/mendoza"
+      }
+    },
+    {
+      "slug": "cordoba",
+      "name": "Córdoba",
+      "fullName": "Quiniela de Córdoba",
+      "src": "https://quesalio.com.ar/widget/quiniela/cordoba",
+      "title": "Cabezas de la quiniela: Córdoba y Nacional",
+      "height": 458,
+      "maxWidth": 420,
+      "credit": {
+        "text": "QueSalio.com.ar",
+        "href": "https://quesalio.com.ar/quiniela/cordoba"
+      }
+    },
+    {
+      "slug": "santa-fe",
+      "name": "Santa Fe",
+      "fullName": "Quiniela de Santa Fe",
+      "src": "https://quesalio.com.ar/widget/quiniela/santa-fe",
+      "title": "Cabezas de la quiniela: Santa Fe y Nacional",
+      "height": 432,
+      "maxWidth": 420,
+      "credit": {
+        "text": "QueSalio.com.ar",
+        "href": "https://quesalio.com.ar/quiniela/santa-fe"
+      }
+    },
+    {
+      "slug": "entre-rios",
+      "name": "Entre Ríos",
+      "fullName": "Tómbola de Entre Ríos",
+      "src": "https://quesalio.com.ar/widget/quiniela/entre-rios",
+      "title": "Cabezas de la quiniela: Entre Ríos y Nacional",
+      "height": 458,
+      "maxWidth": 420,
+      "credit": {
+        "text": "QueSalio.com.ar",
+        "href": "https://quesalio.com.ar/quiniela/entre-rios"
+      }
+    },
+    {
+      "slug": "catamarca",
+      "name": "Catamarca",
+      "fullName": "Quiniela de Catamarca",
+      "src": "https://quesalio.com.ar/widget/quiniela/catamarca",
+      "title": "Cabezas de la quiniela: Catamarca y Nacional",
+      "height": 432,
+      "maxWidth": 420,
+      "credit": {
+        "text": "QueSalio.com.ar",
+        "href": "https://quesalio.com.ar/quiniela/catamarca"
+      }
+    },
+    {
+      "slug": "san-juan",
+      "name": "San Juan",
+      "fullName": "Quiniela de San Juan",
+      "src": "https://quesalio.com.ar/widget/quiniela/san-juan",
+      "title": "Cabezas de la quiniela: San Juan y Nacional",
+      "height": 380,
+      "maxWidth": 420,
+      "credit": {
+        "text": "QueSalio.com.ar",
+        "href": "https://quesalio.com.ar/quiniela/san-juan"
+      }
+    },
+    {
+      "slug": "rio-negro",
+      "name": "Río Negro",
+      "fullName": "Quiniela de Río Negro",
+      "src": "https://quesalio.com.ar/widget/quiniela/rio-negro",
+      "title": "Cabezas de la quiniela: Río Negro y Nacional",
+      "height": 432,
+      "maxWidth": 420,
+      "credit": {
+        "text": "QueSalio.com.ar",
+        "href": "https://quesalio.com.ar/quiniela/rio-negro"
+      }
+    },
+    {
+      "slug": "san-luis",
+      "name": "San Luis",
+      "fullName": "Quiniela de San Luis",
+      "src": "https://quesalio.com.ar/widget/quiniela/san-luis",
+      "title": "Cabezas de la quiniela: San Luis y Nacional",
+      "height": 432,
+      "maxWidth": 420,
+      "credit": {
+        "text": "QueSalio.com.ar",
+        "href": "https://quesalio.com.ar/quiniela/san-luis"
+      }
+    },
+    {
+      "slug": "neuquen",
+      "name": "Neuquén",
+      "fullName": "Quiniela de Neuquén",
+      "src": "https://quesalio.com.ar/widget/quiniela/neuquen",
+      "title": "Cabezas de la quiniela: Neuquén y Nacional",
+      "height": 432,
+      "maxWidth": 420,
+      "credit": {
+        "text": "QueSalio.com.ar",
+        "href": "https://quesalio.com.ar/quiniela/neuquen"
+      }
+    }
+  ]
+}
